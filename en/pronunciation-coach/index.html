@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Russian pronunciation coach: 20 words | Yalla Russi</title>
+<meta name="description" content="Say a Russian word out loud and see a score out of 100 plus the letters that were off. Twenty words from the shift, with audio.">
+<meta name="theme-color" content="#0B0E14">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yalla Russi">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta property="og:title" content="Russian pronunciation coach: 20 words | Yalla Russi">
+<meta property="og:description" content="Say a Russian word out loud and see a score out of 100 plus the letters that were off. Twenty words from the shift, with audio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a63d2a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' font-weight='700' fill='%23fff' text-anchor='middle'%3E%D9%8A%D9%84%D8%A7%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/cairo-latin.woff2?v=11d6e76f" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/cairo-arabic.woff2?v=0b37de50" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=7d1fb293">
+
+<!-- seo:start -->
+<link rel="canonical" href="https://yallarussi.com/en/pronunciation-coach">
+<link rel="alternate" hreflang="ar" href="https://yallarussi.com/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%86%D8%B7%D9%82">>
+<link rel="alternate" hreflang="en" href="https://yallarussi.com/en/pronunciation-coach">>
+<link rel="alternate" hreflang="x-default" href="https://yallarussi.com/en/pronunciation-coach">>
+<meta property="og:url" content="https://yallarussi.com/en/pronunciation-coach">
+<meta property="og:image" content="https://yallarussi.com/en/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yalla Russi — practical Russian for tourism staff">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Russian pronunciation coach: 20 words | Yalla Russi">
+<meta name="twitter:description" content="Say a Russian word out loud and see a score out of 100 plus the letters that were off. Twenty words from the shift, with audio.">
+<meta name="twitter:image" content="https://yallarussi.com/en/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Russian pronunciation coach", "description": "Say a Russian word out loud and see a score out of 100 plus the letters that were off. Twenty words from the shift, with audio.", "url": "https://yallarussi.com/en/pronunciation-coach", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Yalla Russi", "url": "https://yallarussi.com/"}}</script>
+<!-- seo:end -->
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+</head>
+
+<style>
+.coach{margin:22px 0 0;padding:18px;border:1px solid var(--line);border-radius:22px;background:var(--paper-2)}
+.coach__top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.84rem;color:var(--muted)}
+.coach__bar{height:6px;border-radius:999px;background:var(--surface-2);margin:10px 0 0;overflow:hidden}
+.coach__bar i{display:block;height:100%;width:5%;border-radius:999px;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .25s}
+.coach__word{margin:18px 0 0;text-align:center}
+.coach__ru{font-family:var(--font-ru);font-size:clamp(2rem,9vw,3rem);font-weight:700;direction:ltr;margin:0;line-height:1.2}
+.coach__tr{margin:6px 0 0;font-size:.98rem;color:var(--muted);font-style:italic;direction:ltr}
+.coach__en{margin:6px 0 0;font-size:1.05rem;font-weight:700}
+.coach__actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
+.cbtn{flex:1 1 140px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:.85rem 1rem;
+  border-radius:14px;font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;min-height:48px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink)}
+.cbtn svg{width:18px;height:18px}
+.cbtn--mic{background:var(--accent-btn,#C9451F);color:#fff;border-color:transparent}
+.cbtn--mic[disabled]{opacity:.55;cursor:default}
+.cbtn--mic[data-live="1"]{background:#7a1f12}
+.coach__res{margin:16px 0 0;min-height:86px;padding:14px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.coach__score{font-size:1.7rem;font-weight:800;margin:0;line-height:1.2}
+.coach__verdict{margin:4px 0 0;font-weight:700}
+.coach__hint{margin:8px 0 0;font-size:.92rem;color:var(--ink-2);line-height:1.7}
+.coach__heard{margin:8px 0 0;font-size:.85rem;color:var(--muted);direction:ltr}
+.coach__next{margin:14px 0 0;width:100%;padding:.8rem;border-radius:14px;border:1px solid var(--line);background:transparent;
+  color:var(--ink);font:inherit;font-weight:800;cursor:pointer;min-height:46px}
+.coach__truth{margin:16px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7}
+.tips{margin:26px 0 0;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--paper-2)}
+.tips h2{font-size:1.08rem;margin:0 0 8px}
+.tips ul{margin:0;padding-inline-start:18px}
+.tips li{margin:7px 0;font-size:.92rem;line-height:1.7}
+.hero h1{font-size:clamp(1.35rem,5vw,2.1rem);line-height:1.3;overflow-wrap:anywhere}
+@media (max-width:420px){.wrap{padding-left:.85rem;padding-right:.85rem}.coach{padding:14px}.cbtn{flex:1 1 100%}}
+</style>
+
+<script>
+(function(root){
+  'use strict';
+
+  var PAIRS = [
+    ['б', 'п', 0.3], ['в', 'ф', 0.3], ['д', 'т', 0.3], ['ж', 'ш', 0.35], ['з', 'с', 0.3],
+    ['г', 'к', 0.3], ['ы', 'и', 0.3], ['ш', 'щ', 0.45], ['ч', 'ц', 0.45], ['ц', 'с', 0.5],
+    ['о', 'а', 0.4], ['е', 'и', 0.4], ['я', 'а', 0.45], ['ю', 'у', 0.45], ['ё', 'о', 0.4],
+    ['й', 'и', 0.4], ['л', 'р', 0.7], ['м', 'н', 0.6], ['т', 'ч', 0.5], ['к', 'х', 0.6]
+  ];
+
+  var COST = {};
+  PAIRS.forEach(function (p) {
+    COST[p[0] + '>' + p[1]] = p[2];
+    COST[p[1] + '>' + p[0]] = p[2];
+  });
+
+  function normalize(s) {
+    return String(s || '')
+      .toLowerCase()
+      .replace(/ё/g, 'е')
+      // Russian spelling -> the sounds people actually say (счёт is said "щёт")
+      .replace(/сч/g, 'щ').replace(/зч/g, 'щ')
+      .replace(/сш/g, 'ш').replace(/зш/g, 'ш')
+      .replace(/ться/g, 'ца').replace(/тся/g, 'ца')
+      .replace(/[^а-я\s-]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function subCost(a, b) {
+    if (a === b) return 0;
+    return COST[a + '>' + b] != null ? COST[a + '>' + b] : 1;
+  }
+
+  /* weighted edit distance, plus the operations so we can name the letters that differed */
+  function align(target, heard) {
+    var n = target.length, m = heard.length, i, j;
+    var d = [], ops = [];
+    for (i = 0; i <= n; i++) { d.push(new Array(m + 1).fill(0)); ops.push(new Array(m + 1).fill(null)); }
+    for (i = 0; i <= n; i++) { d[i][0] = i; ops[i][0] = i ? 'del' : null; }
+    for (j = 0; j <= m; j++) { d[0][j] = j; ops[0][j] = j ? 'ins' : null; }
+    for (i = 1; i <= n; i++) {
+      for (j = 1; j <= m; j++) {
+        var c = subCost(target[i - 1], heard[j - 1]);
+        var diag = d[i - 1][j - 1] + c;
+        var del = d[i - 1][j] + 1;
+        var ins = d[i][j - 1] + 1;
+        var best = Math.min(diag, del, ins);
+        d[i][j] = best;
+        ops[i][j] = best === diag ? (c === 0 ? 'match' : 'sub') : (best === del ? 'del' : 'ins');
+      }
+    }
+    var diffs = [], ii = n, jj = m;
+    while (ii > 0 || jj > 0) {
+      var op = ops[ii][jj];
+      if (op === 'match') { ii--; jj--; }
+      else if (op === 'sub') { diffs.unshift({ expected: target[ii - 1], heard: heard[jj - 1] }); ii--; jj--; }
+      else if (op === 'del') { diffs.unshift({ expected: target[ii - 1], heard: null }); ii--; }
+      else { diffs.unshift({ expected: null, heard: heard[jj - 1] }); jj--; }
+    }
+    return { cost: d[n][m], diffs: diffs };
+  }
+
+  function scoreWord(targetRaw, heardRaw) {
+    var target = normalize(targetRaw), heard = normalize(heardRaw);
+    if (!target) return { score: 0, exact: false, diffs: [] };
+    if (!heard) return { score: 0, exact: false, diffs: [], empty: true };
+    if (target === heard) return { score: 100, exact: true, diffs: [] };
+    var r = align(target, heard);
+    var cost = r.cost;
+    // a wrong first consonant in a short word is almost always a different word, not an accent
+    var firstBad = r.diffs.length && r.diffs[0].expected && r.diffs[0].heard &&
+                   subCost(r.diffs[0].expected, r.diffs[0].heard) === 1;
+    if (firstBad && target.length <= 4) cost += 0.5;
+    var score = Math.round(100 * Math.max(0, 1 - cost / target.length));
+    return { score: score, exact: false, cost: cost, diffs: r.diffs };
+  }
+
+  /* SpeechRecognition can return several alternatives, or a whole phrase; score every token
+     and every alternative, and keep the best one. */
+  function scoreBest(targetRaw, alternatives) {
+    var list = Array.isArray(alternatives) ? alternatives : [alternatives];
+    var best = null;
+    list.forEach(function (alt) {
+      var tokens = normalize(alt).split(' ').filter(Boolean);
+      if (!tokens.length) return;
+      tokens.forEach(function (tok) {
+        var r = scoreWord(targetRaw, tok);
+        r.heard = tok;
+        r.full = normalize(alt);
+        if (!best || r.score > best.score) best = r;
+      });
+    });
+    return best || scoreWord(targetRaw, '');
+  }
+
+  function verdict(score) {
+    if (score >= 90) return 'نطقك صح';
+    if (score >= 70) return 'قريب جداً — حرف أو اتنين';
+    if (score >= 50) return 'مفهوم، بس محتاج تمرين';
+    return 'جرّب تاني، الصوت طلع لكلمة تانية';
+  }
+
+  /* Arabic hint for the letters that were off, in the site's own pronunciation letters */
+  var AR = {
+    'а': 'أ', 'б': 'ب', 'в': 'ڤ', 'г': 'گ', 'д': 'د', 'е': 'يِ', 'ё': 'يُو', 'ж': 'ژ', 'з': 'ز',
+    'и': 'إِ', 'й': 'ي', 'к': 'ك', 'л': 'ل', 'м': 'م', 'н': 'ن', 'о': 'أُو', 'п': 'پ', 'р': 'ر',
+    'с': 'س', 'т': 'ت', 'у': 'أُو', 'ф': 'ف', 'х': 'خ', 'ц': 'تس', 'ч': 'تش', 'ш': 'ش', 'щ': 'شّ',
+    'ъ': '', 'ы': 'إِي', 'ь': '', 'э': 'إِي', 'ю': 'يُو', 'я': 'يَا'
+  };
+
+  function hint(result) {
+    if (!result || result.exact) return '';
+    var parts = [];
+    (result.diffs || []).slice(0, 3).forEach(function (d) {
+      if (d.expected && d.heard) parts.push('«' + d.expected + '» (' + (AR[d.expected] || d.expected) + ') طلعت «' + d.heard + '» (' + (AR[d.heard] || d.heard) + ')');
+      else if (d.expected) parts.push('«' + d.expected + '» (' + (AR[d.expected] || d.expected) + ') ناقصة');
+      else parts.push('فيه حرف زيادة «' + d.heard + '»');
+    });
+    return parts.join('، ');
+  }
+
+  var api = {
+    normalize: normalize, scoreWord: scoreWord, scoreBest: scoreBest,
+    verdict: verdict, hint: hint, align: align
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.YallaPron = api;
+})(window);
+</script>
+<script>
+(function(){
+  var WORDS = [{"slug": "voda", "ru": "вода", "tr": "voda", "en": "water", "audio": "/audio/w-voda.mp3"}, {"slug": "schyot", "ru": "счёт", "tr": "shchyot", "en": "the bill", "audio": "/audio/w-schyot.mp3"}, {"slug": "klyuch", "ru": "ключ", "tr": "klyuch", "en": "key", "audio": "/audio/w-klyuch.mp3"}, {"slug": "zavtrak", "ru": "завтрак", "tr": "zavtrak", "en": "breakfast", "audio": "/audio/w-zavtrak.mp3"}, {"slug": "nomer", "ru": "номер", "tr": "nomer", "en": "room / number", "audio": "/audio/w-nomer.mp3"}, {"slug": "skolko", "ru": "сколько", "tr": "skolko", "en": "how much", "audio": "/audio/w-skolko.mp3"}, {"slug": "pozhaluysta", "ru": "пожалуйста", "tr": "pozhaluysta", "en": "please", "audio": "/audio/w-pozhaluysta.mp3"}, {"slug": "spasibo", "ru": "спасибо", "tr": "spasibo", "en": "thank you", "audio": "/audio/w-spasibo.mp3"}, {"slug": "zdravstvuyte", "ru": "здравствуйте", "tr": "zdravstvuyte", "en": "hello", "audio": "/audio/w-zdravstvuyte.mp3"}, {"slug": "khorosho", "ru": "хорошо", "tr": "khorosho", "en": "fine, all right", "audio": "/audio/w-khorosho.mp3"}, {"slug": "seychas", "ru": "сейчас", "tr": "seychas", "en": "right now", "audio": "/audio/w-seychas.mp3"}, {"slug": "mozhno", "ru": "можно", "tr": "mozhno", "en": "may I", "audio": "/audio/w-mozhno.mp3"}, {"slug": "nuzhno", "ru": "нужно", "tr": "nuzhno", "en": "need to", "audio": "/audio/w-nuzhno.mp3"}, {"slug": "khochu", "ru": "хочу", "tr": "khochu", "en": "I want", "audio": "/audio/w-khochu.mp3"}, {"slug": "dayte", "ru": "дайте", "tr": "dayte", "en": "give me", "audio": "/audio/w-dayte.mp3"}, {"slug": "vot", "ru": "вот", "tr": "vot", "en": "here", "audio": "/audio/w-vot.mp3"}, {"slug": "gde", "ru": "где", "tr": "gde", "en": "where", "audio": "/audio/w-gde.mp3"}, {"slug": "chto", "ru": "что", "tr": "chto", "en": "what", "audio": "/audio/w-chto.mp3"}, {"slug": "pochemu", "ru": "почему", "tr": "pochemu", "en": "why", "audio": "/audio/w-pochemu.mp3"}, {"slug": "chay", "ru": "чай", "tr": "chay", "en": "tea", "audio": "/audio/w-chay.mp3"}];
+  var VERDICT=function(s){
+    if(s>=90) return 'That is right.';
+    if(s>=70) return 'Very close: one or two letters.';
+    if(s>=50) return 'Understandable, but it needs practice.';
+    return 'Try again: that came out as another word.';
+  };
+  var NOT_HEARING = "I am not hearing you well. Get closer to the mic and try again.";
+  var AR_LETTER = {'а':'a','б':'b','в':'v','г':'g','д':'d','е':'ye','ё':'yo','ж':'zh','з':'z','и':'ee','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'oo','ф':'f','х':'kh','ц':'ts','ч':'ch','ш':'sh','щ':'shch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya'};
+  function hint(r){
+    if(!r || r.exact) return '';
+    var out=[];
+    (r.diffs||[]).slice(0,3).forEach(function(d){
+      if(d.expected && d.heard) out.push('«'+d.expected+'» ('+(AR_LETTER[d.expected]||d.expected)+') came out «'+d.heard+'» ('+(AR_LETTER[d.heard]||d.heard)+')');
+      else if(d.expected) out.push('«'+d.expected+'» ('+(AR_LETTER[d.expected]||d.expected)+') is missing');
+      else out.push('an extra «'+d.heard+'»');
+    });
+    return out.join('; ');
+  }
+  function init(){
+    var i=0, best=0;
+    var elRu=document.querySelector('[data-ru]'), elTr=document.querySelector('[data-tr]'), elEn=document.querySelector('[data-en]'),
+        elProg=document.querySelector('[data-progress]'), elBar=document.querySelector('[data-bar]'),
+        elScore=document.querySelector('[data-score]'), elVerdict=document.querySelector('[data-verdict]'),
+        elHint=document.querySelector('[data-hint]'), elHeard=document.querySelector('[data-heard]'),
+        btnHear=document.querySelector('[data-hear]'), btnMic=document.querySelector('[data-mic]'), btnNext=document.querySelector('[data-next]');
+    var audio=new Audio();
+    function paint(){
+      var w=WORDS[i];
+      elRu.textContent=w.ru; elTr.textContent=w.tr; elEn.textContent=w.en;
+      elProg.textContent='Word '+(i+1)+' of '+WORDS.length;
+      elBar.style.width=Math.round((i+1)/WORDS.length*100)+'%';
+      elScore.textContent=''; elVerdict.textContent=''; elHint.textContent=''; elHeard.textContent='';
+      audio.src=w.audio;
+    }
+    btnHear.addEventListener('click',function(){ audio.currentTime=0; audio.play().catch(function(){}); });
+    btnNext.addEventListener('click',function(){ i=(i+1)%WORDS.length; paint(); });
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    var rec=null, listening=false;
+    function stopListen(){ listening=false; btnMic.dataset.live='0'; btnMic.innerHTML="<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M6 11a6 6 0 0 0 12 0\"/><path d=\"M12 17v4\"/></svg>"+' Speak'; try{rec&&rec.stop();}catch(e){} }
+    function startListen(){
+      rec=new SR(); rec.lang='ru-RU'; rec.interimResults=false; rec.maxAlternatives=5;
+      listening=true; btnMic.dataset.live='1'; btnMic.innerHTML='Listening… tap to stop';
+      elScore.textContent=''; elVerdict.textContent=''; elHint.textContent=''; elHeard.textContent='Listening…';
+      var done=false;
+      rec.onresult=function(ev){
+        done=true;
+        var alts=[]; for(var k=0;k<ev.results[0].length;k++) alts.push(ev.results[0][k].transcript);
+        var r=window.YallaPron.scoreBest(WORDS[i].ru,alts);
+        elScore.textContent=r.score+' / 100';
+        elVerdict.textContent=VERDICT(r.score);
+        elHint.textContent=hint(r);
+        elHeard.textContent=alts.length?('I heard: «'+alts[0]+'»'):'';
+        if(r.score>best){ best=r.score; }
+        stopListen();
+      };
+      rec.onerror=function(ev){
+        if(ev.error==='no-speech'||ev.error==='aborted'){ elVerdict.textContent=NOT_HEARING; }
+        else if(ev.error==='not-allowed'){ elVerdict.textContent='The microphone is blocked in the browser.'; }
+        else { elVerdict.textContent=NOT_HEARING; }
+        stopListen();
+      };
+      rec.onend=function(){ if(!done && listening){ elVerdict.textContent=NOT_HEARING; } stopListen(); };
+      try{ rec.start(); } catch(e){ fallback(); }
+    }
+    if(SR){ btnMic.addEventListener('click',function(){ listening?stopListen():startListen(); }); }
+    else { fallback(); }
+    function fallback(){
+      btnMic.disabled=true;
+      btnMic.textContent='Recording is not available';
+      elVerdict.textContent='This browser cannot listen. Use “Hear it first” and repeat after the audio.';
+    }
+    paint();
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
+
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__in">
+    <a class="brand" href="/en/"><span class="brand__mark"><span>يلا</span></span><span>يلا روسي</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/en/waiters-sharm">Waiters</a><a href="/en/hotel-reception">Hotels</a><a href="/en/taking-orders">Orders</a><a href="/en/numbers">Numbers</a>
+    </nav>
+    <a class="lang-switch" href="/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%86%D8%B7%D9%82" hreflang="ar" lang="ar" dir="rtl">العربية</a>
+  </div>
+</header>
+
+<main id="main"><div class="wrap">
+<div class="hero">
+  <p class="eyebrow">Coach</p>
+  <h1>Say it out loud and see how you did</h1>
+  <p class="lede">Twenty words you say every shift. Press the mic, say the word, and the page tells you what was off, not just "wrong". If your browser cannot listen, it records you and plays the right one next to it instead.</p>
+  <p class="meta-row"><span>20 words · score out of 100 · no account</span></p>
+</div>
+<div class="coach">
+  <div class="coach__top"><span data-progress>Word 1 of 20</span><span data-best></span></div>
+  <div class="coach__bar" aria-hidden="true"><i data-bar></i></div>
+  <div class="coach__word">
+    <p class="coach__ru" lang="ru" dir="ltr" data-ru></p>
+    <p class="coach__tr" data-tr></p>
+    <p class="coach__en" data-en></p>
+  </div>
+  <div class="coach__actions">
+    <button class="cbtn" type="button" data-hear><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 9a5 5 0 1 1 8 4c-1.4 1.2-2 2-2 3.5A2.5 2.5 0 0 1 10.5 19"/><path d="M10 9a2 2 0 1 1 3 1.7"/></svg> Hear it first</button>
+    <button class="cbtn cbtn--mic" type="button" data-mic><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0"/><path d="M12 17v4"/></svg> Speak</button>
+  </div>
+  <div class="coach__res">
+    <p class="coach__score" data-score></p>
+    <p class="coach__verdict" data-verdict></p>
+    <p class="coach__hint" data-hint></p>
+    <p class="coach__heard" data-heard></p>
+  </div>
+  <button class="coach__next" type="button" data-next>Next word</button>
+  <p class="coach__truth">Recognition runs on your browser's own speech service, the same way it works on any site that uses the microphone, not on a Yalla Russi server. We do not record or keep your voice. In the recording fallback the audio stays on your device.</p>
+</div>
+<div class="tips">
+  <h2>How to get a better score</h2>
+  <ul>
+    <li>Listen to the word first, then copy it out loud before you press the mic.</li>
+    <li>Do not rush. Russian takes its time, and a fast word turns into a different word.</li>
+    <li>If the room is noisy, get closer to the mic. A low score then is the room, not you.</li>
+    <li>70 and up means the person listening understood you. 90 and up means you are very close to the Russian.</li>
+  </ul>
+</div>
+<section class="tips" style="margin-top:22px"><h2>Where to go next</h2>
+<ul>
+  <li><a href="/en/word-of-day">Thirty words, one a day</a></li>
+  <li><a href="/en/alphabet">The alphabet and the sounds</a></li>
+  <li><a href="/en/top-100-phrases">The 100 Russian phrases you actually use at work</a></li>
+  <li>The same page in Arabic: <a href="/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%86%D8%B7%D9%82" lang="ar" dir="rtl">مدرب النطق</a></li>
+</ul></section>
+</div></main>
+
+<footer class="site-footer">
+  <div class="site-footer__in">
+    <p>يلا روسي · practical Russian for tourism staff · for anyone serving Russian guests</p>
+    <p><a href="/en/">Home</a> · <a href="/en/waiters-sharm">Waiters</a> · <a href="/en/hotel-reception">Hotels</a> · <a href="/en/taking-orders">Orders</a> · <a href="/en/numbers">Numbers</a> · <a href="/en/job-interview">Job interview</a> · <a href="/en/alphabet">Alphabet</a> · <a href="/en/greetings">Greetings</a> · <a href="/en/grammar">Grammar</a> · <a href="/en/airport">Airport</a> · <a href="/en/transport">Transport</a> · <a href="/en/shopping">Shopping</a> · <a href="/en/doctor">Doctor</a> · <a href="/en/restaurant">Restaurant</a> · <a href="/en/housing">Housing</a> · <a href="/en/bank">Bank</a> · <a href="/en/phone">Phone</a> · <a href="/en/emergency">Emergency</a> · <a href="/en/about">About</a> · <a href="/en/privacy">Privacy</a> · <a href="/en/terms">Terms</a> · <a href="/en/all-phrases">All phrase pages</a></p>
+  </div>
+</footer>
+<script src="../assets/audio.js?v=452467ff" defer></script>
+<script src="../assets/drill.js?v=f72ce5af" defer></script>
+<div class="dock" id="dock" aria-hidden="true">
+  <div>
+    <p class="dock__text" data-dock-text></p>
+    <p class="dock__meta" data-dock-meta></p>
+  </div>
+  <button class="dock__stop" type="button" data-dock-stop aria-label="Stop audio">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor"/></svg>
+  </button>
+  <div class="dock__bar" aria-hidden="true"><i data-dock-bar></i></div>
+</div>
+<nav class="tabbar" aria-label="Quick navigation">
+  <a href="/en/" data-tab="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="/en/phrases/" data-tab="phrases">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h16"/><path d="M4 12h10"/><path d="M4 17.5h13"/></svg>
+    <span>Phrases</span>
+  </a>
+  <a href="/en/#pages" data-tab="pages">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg>
+    <span>Pages</span>
+  </a>
+  <a href="/en/greetings#drill" data-tab="drill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
+    <span>Practice</span>
+  </a>
+</nav>
+<script>window.YR_I18N={"done": "Mark this page as done", "doneOn": "Done ✓", "notStarted": "Not started yet", "score": "Right {0} · Wrong {1}", "finished": "Finished: {0} of {1}", "q": "Question {0} of {1}", "listen": "Play the phrase", "choose": "Choose the meaning", "right": "Right. ", "wrong": "Not quite. The answer: ", "next": "Next question", "seeResult": "See result", "again": "Play again", "result": "Your score <span>{0} of {1}</span>", "good": "Nice work.", "mid": "Not bad, run through it again.", "bad": "Go back over the phrases, then try again.", "digits": false, "dockStop": "Stop audio", "playAll": "Play the whole section", "playAllStop": "Stop", "progress": "Finished {0} of {1}", "progressLabel": "Your progress", "audioUnavailable": "Audio unavailable", "toRussian": " · what is this number in Russian?", "toNumber": " · which number is this?", "chooseRussian": "Choose the Russian", "chooseNumber": "Choose the number", "listenNumber": "Play the number"};</script>
+<script src="../assets/app.js?v=adcc404f" defer></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+<script src="/assets/pwa.js?v=369df9ec" defer></script>
+</body>
+</html>

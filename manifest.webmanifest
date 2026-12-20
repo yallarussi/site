@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "يلا روسي — روسي للشغل",
+  "short_name": "يلا روسي",
+  "description": "عبارات روسية جاهزة للمشتغلين في السياحة المصرية: نطق بالعربي، صوت لكل عبارة، وشغل من غير نت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?src=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14",
+  "categories": ["education", "travel", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "أداة النطق", "short_name": "النطق", "url": "/pronounce" },
+    { "name": "استقبال الفنادق", "short_name": "فنادق", "url": "/الروسية-للاستقبال-في-الفنادق" },
+    { "name": "أرقام وأسعار", "short_name": "أرقام", "url": "/الأرقام-والأسعار-بالروسي" }
+  ]
+}

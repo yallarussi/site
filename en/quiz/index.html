@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Russian quizzes: hear the phrase, pick the meaning | Yalla Russi</title>
+<meta name="description" content="Ten questions per section: the phrase plays, you pick what it means. Reception, taking orders, airport, shopping. Score stays on the page.">
+<meta name="theme-color" content="#0B0E14">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yalla Russi">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta property="og:title" content="Four Russian quizzes: hear the phrase, pick the meaning | Yalla Russi">
+<meta property="og:description" content="Ten questions per section: the phrase plays, you pick what it means. Reception, taking orders, airport, shopping. Score stays on the page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a63d2a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' font-weight='700' fill='%23fff' text-anchor='middle'%3E%D9%8A%D9%84%D8%A7%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/cairo-latin.woff2?v=11d6e76f" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/cairo-arabic.woff2?v=0b37de50" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=7d1fb293">
+
+<!-- seo:start -->
+<link rel="canonical" href="https://yallarussi.com/en/quiz">
+<link rel="alternate" hreflang="ar" href="https://yallarussi.com/%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A">>
+<link rel="alternate" hreflang="en" href="https://yallarussi.com/en/quiz">>
+<link rel="alternate" hreflang="x-default" href="https://yallarussi.com/en/quiz">>
+<meta property="og:url" content="https://yallarussi.com/en/quiz">
+<meta property="og:image" content="https://yallarussi.com/en/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yalla Russi — practical Russian for tourism staff">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Four Russian quizzes: hear the phrase, pick the meaning | Yalla Russi">
+<meta name="twitter:description" content="Ten questions per section: the phrase plays, you pick what it means. Reception, taking orders, airport, shopping. Score stays on the page.">
+<meta name="twitter:image" content="https://yallarussi.com/en/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Four Russian quizzes", "description": "Ten questions per section: the phrase plays, you pick what it means. Reception, taking orders, airport, shopping. Score stays on the page.", "url": "https://yallarussi.com/en/quiz", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Yalla Russi", "url": "https://yallarussi.com/"}}</script>
+<!-- seo:end -->
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+</head>
+
+<style>
+.qz{margin:26px 0 0;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--paper-2)}
+.qz h2{font-size:1.15rem;margin:0 0 4px}
+.qz p{font-size:.92rem;opacity:.85;margin:0 0 12px}
+.qz__btn{display:inline-flex;align-items:center;gap:8px;padding:.75rem 1.1rem;border-radius:12px;border:0;
+  background:var(--accent-btn,#C9451F);color:#fff;font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;min-height:44px}
+.qz__bar{display:flex;justify-content:space-between;font-size:.82rem;opacity:.8;margin:0 0 8px}
+.qz__ru{font-size:1.5rem;font-weight:700;direction:ltr;text-align:left;margin:0 0 4px}
+.qz__opts{display:grid;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.qz__opt{width:100%;text-align:start;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font:inherit;font-size:.96rem;cursor:pointer;min-height:46px}
+.qz__opt:hover{border-color:var(--accent)}
+.qz__opt[data-state="right"]{border-color:var(--teal);background:#10231f}
+.qz__opt[data-state="wrong"]{border-color:var(--bad);background:#2a1210}
+.qz__score{font-weight:800;margin:14px 0 0}
+.qz__verdict{font-size:.95rem;margin:6px 0 0;opacity:.9}
+.hero h1{font-size:clamp(1.35rem,5vw,2.1rem);line-height:1.32;overflow-wrap:anywhere}
+@media (max-width:420px){.wrap{padding-left:.85rem;padding-right:.85rem}.qz__ru{font-size:1.32rem}}
+</style>
+
+<script>
+(function(){
+(function(root){
+  'use strict';
+
+  function shuffle(list, rng) {
+    var a = list.slice();
+    var r = rng || Math.random;
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(r() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  /* One round: `size` questions, each with 4 options (the right one + 3 other meanings). */
+  function buildRound(items, size, rng) {
+    var r = rng || Math.random;
+    var pool = shuffle(items, r).slice(0, size);
+    return pool.map(function (item) {
+      var others = shuffle(items.filter(function (x) { return x.ar !== item.ar; }), r).slice(0, 3);
+      var options = shuffle([item].concat(others), r);
+      return {
+        ru: item.ru,
+        tr: item.tr,
+        ar: item.ar,
+        audio: item.audio,
+        options: options.map(function (o) { return o.ar; }),
+        correct: options.map(function (o) { return o.ar; }).indexOf(item.ar)
+      };
+    });
+  }
+
+  /* answers: array of chosen option indexes (null when skipped) */
+  function grade(round, answers) {
+    var score = 0;
+    for (var i = 0; i < round.length; i++) {
+      if (answers[i] === round[i].correct) score++;
+    }
+    return { score: score, total: round.length };
+  }
+
+  function verdict(score, total) {
+    if (score === total) return 'كلهم صح. جرب قسم تاني.';
+    if (score >= Math.ceil(total * 0.7)) return 'كويس. الأخطاء دي هي اللي تستاهل ترجع لها.';
+    if (score >= Math.ceil(total * 0.4)) return 'نص ونص. راجع العبارات اللي غلطت فيها وارجع جرّب.';
+    return 'محتاج مراجعة. افتح صفحة القسم واقرا العبارات تاني، وبعدين ارجع.';
+  }
+
+  var api = { shuffle: shuffle, buildRound: buildRound, grade: grade, verdict: verdict };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.YallaQuiz = api;
+})(window);
+})();
+</script>
+<script>
+(function(){
+  function init(){
+  var DATA = {"hotel": [{"ru": "Ваш паспорт, пожалуйста.", "tr": "Vash pasport, pozhaluysta.", "en": "Your passport, please.", "ar": "Your passport, please.", "audio": "/audio/ap02.mp3"}, {"ru": "Чем я могу вам помочь?", "tr": "Chem ya mogu vam pomoch?", "en": "How can I help you?", "ar": "How can I help you?", "audio": "/audio/h02.mp3"}, {"ru": "Вы хотите заселиться?", "tr": "Vy khotite zaselitsya?", "en": "Would you like to check in?", "ar": "Would you like to check in?", "audio": "/audio/h03.mp3"}, {"ru": "У вас есть бронирование?", "tr": "U vas est bronirovanie?", "en": "Do you have a booking?", "ar": "Do you have a booking?", "audio": "/audio/h08.mp3"}, {"ru": "На какое имя бронь?", "tr": "Na kakoe imya bron?", "en": "What name is the booking under?", "ar": "What name is the booking under?", "audio": "/audio/h09.mp3"}, {"ru": "На сколько ночей вы у нас?", "tr": "Na skolko nochey vy u nas?", "en": "How many nights are you staying with us?", "ar": "How many nights are you staying with us?", "audio": "/audio/h12.mp3"}, {"ru": "Вот ваш ключ.", "tr": "Vot vash klyuch.", "en": "Here is your key.", "ar": "Here is your key.", "audio": "/audio/h13.mp3"}, {"ru": "Во сколько завтрак?", "tr": "Vo skolko zavtrak?", "en": "What time is breakfast?", "ar": "What time is breakfast?", "audio": "/audio/h34.mp3"}, {"ru": "Пароль от вай-фая.", "tr": "Parol ot vay-faya.", "en": "The wi-fi password.", "ar": "The wi-fi password.", "audio": "/audio/h31.mp3"}, {"ru": "Выезд до двенадцати.", "tr": "Vyezd do dvenadtsati.", "en": "Check-out is before twelve.", "ar": "Check-out is before twelve.", "audio": "/audio/h53.mp3"}], "order": [{"ru": "Вы уже решили?", "tr": "Vy uzhe reshili?", "en": "Have you decided?", "ar": "Have you decided?", "audio": "/audio/o02.mp3"}, {"ru": "Какой гарнир?", "tr": "Kakoy garnir?", "en": "What side would you like?", "ar": "What side would you like?", "audio": "/audio/o27.mp3"}, {"ru": "Сколько порций?", "tr": "Skolko portsiy?", "en": "How many portions?", "ar": "How many portions?", "audio": "/audio/o15.mp3"}, {"ru": "Какую прожарку?", "tr": "Kakuyu prozharku?", "en": "How well done?", "ar": "How well done?", "audio": "/audio/o22.mp3"}, {"ru": "Это без глютена?", "tr": "Eto bez glyutena?", "en": "Is it gluten-free?", "ar": "Is it gluten-free?", "audio": "/audio/o35.mp3"}, {"ru": "Ещё один бокал?", "tr": "Eshchyo odin bokal?", "en": "Another glass?", "ar": "Another glass?", "audio": "/audio/o10.mp3"}, {"ru": "Это всё?", "tr": "Eto vsyo?", "en": "Is that everything?", "ar": "Is that everything?", "audio": "/audio/o47.mp3"}, {"ru": "Заказ принят.", "tr": "Zakaz prinyat.", "en": "Your order is in.", "ar": "Your order is in.", "audio": "/audio/o42.mp3"}, {"ru": "Я уточню у повара.", "tr": "Ya utochnyu u povara.", "en": "I'll check with the chef.", "ar": "I'll check with the chef.", "audio": "/audio/o36.mp3"}, {"ru": "Можно принять заказ?", "tr": "Mozhno prinyat zakaz?", "en": "May I take your order?", "ar": "May I take your order?", "audio": "/audio/o01.mp3"}], "airport": [{"ru": "Где регистрация?", "tr": "Gde registratsiya?", "en": "Where is check-in?", "ar": "Where is check-in?", "audio": "/audio/ap01.mp3"}, {"ru": "Вот моя виза.", "tr": "Vot moya viza.", "en": "Here is my visa.", "ar": "Here is my visa.", "audio": "/audio/ap18.mp3"}, {"ru": "У меня стыковка.", "tr": "U menya stykovka.", "en": "I have a connecting flight.", "ar": "I have a connecting flight.", "audio": "/audio/ap36.mp3"}, {"ru": "Где мой выход?", "tr": "Gde moy vykhod?", "en": "Where is my gate?", "ar": "Where is my gate?", "audio": "/audio/ap27.mp3"}, {"ru": "Где трансфер?", "tr": "Gde transfer?", "en": "Where is the transfer?", "ar": "Where is the transfer?", "audio": "/audio/ap37.mp3"}, {"ru": "Где такси?", "tr": "Gde taksi?", "en": "Where is the taxi?", "ar": "Where is the taxi?", "audio": "/audio/ap39.mp3"}, {"ru": "Мне нужна вода.", "tr": "Mne nuzhna voda.", "en": "I need water.", "ar": "I need water.", "audio": "/audio/ap35.mp3"}, {"ru": "Сколько у вас чемоданов?", "tr": "Skolko u vas chemodanov?", "en": "How many suitcases do you have?", "ar": "How many suitcases do you have?", "audio": "/audio/ap05.mp3"}, {"ru": "Можно оставить багаж?", "tr": "Mozhno ostavit bagazh?", "en": "May I leave my bags here?", "ar": "May I leave my bags here?", "audio": "/audio/ap24.mp3"}, {"ru": "Куда вы летите?", "tr": "Kuda vy letite?", "en": "Where are you flying?", "ar": "Where are you flying?", "audio": "/audio/ap04.mp3"}], "shop": [{"ru": "Есть скидка?", "tr": "Est skidka?", "en": "Is there a discount?", "ar": "Is there a discount?", "audio": "/audio/s21.mp3"}, {"ru": "Сколько это стоит?", "tr": "Skolko eto stoit?", "en": "How much does this cost?", "ar": "How much does this cost?", "audio": "/audio/e24.mp3"}, {"ru": "Можно примерить?", "tr": "Mozhno primerit?", "en": "May I try it on?", "ar": "May I try it on?", "audio": "/audio/s07.mp3"}, {"ru": "Можно другой цвет?", "tr": "Mozhno drugoy tsvet?", "en": "Could I have another colour?", "ar": "Could I have another colour?", "audio": "/audio/s16.mp3"}, {"ru": "Есть другой?", "tr": "Est drugoy?", "en": "Do you have another one?", "ar": "Do you have another one?", "audio": "/audio/s43.mp3"}, {"ru": "Я возьму это.", "tr": "Ya vozmu eto.", "en": "I'll take it.", "ar": "I'll take it.", "audio": "/audio/s24.mp3"}, {"ru": "Дайте чек, пожалуйста.", "tr": "Dayte chek, pozhaluysta.", "en": "The receipt, please.", "ar": "The receipt, please.", "audio": "/audio/s29.mp3"}, {"ru": "Можно упаковать?", "tr": "Mozhno upakovat?", "en": "Could you wrap it?", "ar": "Could you wrap it?", "audio": "/audio/s32.mp3"}, {"ru": "Можно вернуть?", "tr": "Mozhno vernut?", "en": "Can I return it?", "ar": "Can I return it?", "audio": "/audio/s35.mp3"}, {"ru": "Я подумаю.", "tr": "Ya podumayu.", "en": "I'll think about it.", "ar": "I'll think about it.", "audio": "/audio/s25.mp3"}]};
+  var VERDICTS=function(s,t){
+    if(s===t) return 'All correct. Try another section.';
+    if(s>=Math.ceil(t*0.7)) return 'Good. The ones you missed are worth going back to.';
+    if(s>=Math.ceil(t*0.4)) return 'Half way. Read the section again and come back.';
+    return 'Worth a review. Open the section page and read the phrases once more.';
+  };
+  document.querySelectorAll('[data-quiz]').forEach(function(root){
+    var items = DATA[root.getAttribute('data-quiz')] || [];
+    var stage = root.querySelector('[data-stage]');
+    var start = root.querySelector('[data-start]');
+    var state = null;
+    function render(){
+      var q = state.round[state.i];
+      stage.innerHTML = '<div class="qz__bar"><span>Question '+(state.i+1)+' of '+state.round.length+'</span><span>Score '+state.score+'</span></div>'
+        + '<p class="qz__ru" lang="ru" dir="ltr">'+q.ru+'</p>'
+        + '<p style="margin:0;font-size:.9rem;opacity:.75;font-style:italic">'+q.tr+'</p>'
+        + '<div style="margin-top:10px">'+'<button class="play" type="button" aria-pressed="false" data-audio="'+q.audio+'" aria-label="Play the phrase">'
+        + '<svg class="play__play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>'
+        + '<svg class="play__pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z" fill="currentColor"/></svg></button></div>'
+        + '<ul class="qz__opts">'+q.options.map(function(o,idx){return '<li><button class="qz__opt" type="button" data-i="'+idx+'">'+o+'</button></li>';}).join('')+'</ul>';
+      stage.hidden = false;
+      var audioBtn = stage.querySelector('.play');
+      audioBtn.addEventListener('click', function(){ if(window.YallaAudio) window.YallaAudio.toggle(audioBtn); });
+      stage.querySelectorAll('.qz__opt').forEach(function(b){
+        b.addEventListener('click', function(){
+          var i = +b.getAttribute('data-i');
+          var right = i === q.correct;
+          b.dataset.state = right ? 'right' : 'wrong';
+          if(!right){ stage.querySelectorAll('.qz__opt')[q.correct].dataset.state='right'; }
+          if(right) state.score++;
+          stage.querySelectorAll('.qz__opt').forEach(function(x){x.disabled=true;});
+          setTimeout(function(){ state.i++; (state.i<state.round.length)?render():done(); }, right?700:1200);
+        });
+      });
+    }
+    function done(){
+      stage.innerHTML = '<p class="qz__score">Score: '+state.score+' / '+state.round.length+'</p>'
+        + '<p class="qz__verdict">'+VERDICTS(state.score,state.round.length)+'</p>'
+        + '<button class="qz__btn" type="button" data-again style="margin-top:12px">Try again</button>';
+      stage.querySelector('[data-again]').addEventListener('click', begin);
+    }
+    function begin(){
+      state = { i:0, score:0, round: window.YallaQuiz.buildRound(items, Math.min(10,items.length)) };
+      start.hidden = true;
+      render();
+    }
+    start.addEventListener('click', begin);
+  });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header__in">
+    <a class="brand" href="/en/"><span class="brand__mark"><span>يلا</span></span><span>يلا روسي</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/en/waiters-sharm">Waiters</a><a href="/en/hotel-reception">Hotels</a><a href="/en/taking-orders">Orders</a><a href="/en/numbers">Numbers</a>
+    </nav>
+    <a class="lang-switch" href="/%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A" hreflang="ar" lang="ar" dir="rtl">العربية</a>
+  </div>
+</header>
+
+<main id="main"><div class="wrap">
+<div class="hero">
+  <p class="eyebrow">Test yourself</p>
+  <h1>Four quizzes: hear the phrase, pick the meaning</h1>
+  <p class="lede">Ten questions per section. The phrase plays, you choose what it means. The score stays on the page: no account, nothing saved.</p>
+  <p class="meta-row"><span>40 questions · 4 sections · audio on every one</span></p>
+</div>
+<section class="qz" data-quiz="hotel">
+  <h2>Hotel reception</h2>
+  <p>10 questions. <a href="/en/hotel-reception">Read the section first</a>.</p>
+  <button class="qz__btn" type="button" data-start>Start</button>
+  <div data-stage hidden></div>
+</section>
+<section class="qz" data-quiz="order">
+  <h2>Taking an order</h2>
+  <p>10 questions. <a href="/en/taking-orders">Read the section first</a>.</p>
+  <button class="qz__btn" type="button" data-start>Start</button>
+  <div data-stage hidden></div>
+</section>
+<section class="qz" data-quiz="airport">
+  <h2>Airport and passport control</h2>
+  <p>10 questions. <a href="/en/airport">Read the section first</a>.</p>
+  <button class="qz__btn" type="button" data-start>Start</button>
+  <div data-stage hidden></div>
+</section>
+<section class="qz" data-quiz="shop">
+  <h2>Shopping</h2>
+  <p>10 questions. <a href="/en/shopping">Read the section first</a>.</p>
+  <button class="qz__btn" type="button" data-start>Start</button>
+  <div data-stage hidden></div>
+</section>
+<section class="qz" style="margin-top:34px"><h2>Where to go next</h2><ul style="margin:0;padding-inline-start:18px;font-size:.95rem">
+<li><a href="/en/top-100-phrases">The 100 Russian phrases you actually use at work</a></li>
+<li><a href="/en/lessons">The ten-lesson path</a></li>
+<li><a href="/en/word-of-day">Thirty words, one a day</a></li>
+<li>The same page in Arabic: <a href="/%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A" lang="ar" dir="rtl">تدريب الروسي</a></li>
+</ul></section>
+</div></main>
+
+<footer class="site-footer">
+  <div class="site-footer__in">
+    <p>يلا روسي · practical Russian for tourism staff · for anyone serving Russian guests</p>
+    <p><a href="/en/">Home</a> · <a href="/en/waiters-sharm">Waiters</a> · <a href="/en/hotel-reception">Hotels</a> · <a href="/en/taking-orders">Orders</a> · <a href="/en/numbers">Numbers</a> · <a href="/en/job-interview">Job interview</a> · <a href="/en/alphabet">Alphabet</a> · <a href="/en/greetings">Greetings</a> · <a href="/en/grammar">Grammar</a> · <a href="/en/airport">Airport</a> · <a href="/en/transport">Transport</a> · <a href="/en/shopping">Shopping</a> · <a href="/en/doctor">Doctor</a> · <a href="/en/restaurant">Restaurant</a> · <a href="/en/housing">Housing</a> · <a href="/en/bank">Bank</a> · <a href="/en/phone">Phone</a> · <a href="/en/emergency">Emergency</a> · <a href="/en/about">About</a> · <a href="/en/privacy">Privacy</a> · <a href="/en/terms">Terms</a> · <a href="/en/all-phrases">All phrase pages</a></p>
+  </div>
+</footer>
+<script src="../assets/audio.js?v=452467ff" defer></script>
+<script src="../assets/drill.js?v=f72ce5af" defer></script>
+<div class="dock" id="dock" aria-hidden="true">
+  <div>
+    <p class="dock__text" data-dock-text></p>
+    <p class="dock__meta" data-dock-meta></p>
+  </div>
+  <button class="dock__stop" type="button" data-dock-stop aria-label="Stop audio">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor"/></svg>
+  </button>
+  <div class="dock__bar" aria-hidden="true"><i data-dock-bar></i></div>
+</div>
+<nav class="tabbar" aria-label="Quick navigation">
+  <a href="/en/" data-tab="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>
+    <span>Home</span>
+  </a>
+  <a href="/en/phrases/" data-tab="phrases">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h16"/><path d="M4 12h10"/><path d="M4 17.5h13"/></svg>
+    <span>Phrases</span>
+  </a>
+  <a href="/en/#pages" data-tab="pages">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg>
+    <span>Pages</span>
+  </a>
+  <a href="/en/greetings#drill" data-tab="drill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
+    <span>Practice</span>
+  </a>
+</nav>
+<script>window.YR_I18N={"done": "Mark this page as done", "doneOn": "Done ✓", "notStarted": "Not started yet", "score": "Right {0} · Wrong {1}", "finished": "Finished: {0} of {1}", "q": "Question {0} of {1}", "listen": "Play the phrase", "choose": "Choose the meaning", "right": "Right. ", "wrong": "Not quite. The answer: ", "next": "Next question", "seeResult": "See result", "again": "Play again", "result": "Your score <span>{0} of {1}</span>", "good": "Nice work.", "mid": "Not bad, run through it again.", "bad": "Go back over the phrases, then try again.", "digits": false, "dockStop": "Stop audio", "playAll": "Play the whole section", "playAllStop": "Stop", "progress": "Finished {0} of {1}", "progressLabel": "Your progress", "audioUnavailable": "Audio unavailable", "toRussian": " · what is this number in Russian?", "toNumber": " · which number is this?", "chooseRussian": "Choose the Russian", "chooseNumber": "Choose the number", "listenNumber": "Play the number"};</script>
+<script src="../assets/app.js?v=adcc404f" defer></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+<script src="/assets/pwa.js?v=369df9ec" defer></script>
+</body>
+</html>
